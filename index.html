@@ -229,23 +229,39 @@
                     <i class="fas fa-search-location" aria-hidden="true"></i>
                     <span>Actively Seeking Research Stay / Visiting Researcher Position</span>
                 </div>
-                <h1 class="hero-name animate-on-scroll">
-                    Seyed Mohamad<br><span class="name-accent">Moghadas</span>
+
+                <h1 class="hero-greeting animate-on-scroll">
+                    Hi,<br><span class="name-accent">I&rsquo;m Seyed!</span>
                 </h1>
-                <p class="hero-title animate-on-scroll">
-                    PhD Researcher in Deep Learning &amp; Spatio-Temporal Modeling
+                <p class="hero-subtitle animate-on-scroll">
+                    PhD Researcher in Deep Learning &amp; Spatio-Temporal Modeling &mdash; VUB, Brussels
                 </p>
-                <p class="hero-affiliation animate-on-scroll">
-                    <i class="fas fa-university" aria-hidden="true"></i>
-                    Vrije Universiteit Brussel (VUB) &mdash; ETRO Department
-                </p>
-                <p class="hero-location animate-on-scroll">
-                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-                    Brussels, Belgium
-                </p>
-                <div class="hero-tagline animate-on-scroll">
-                    <p>Developing novel deep generative methods&mdash;diffusion models, flow matching, and LLMs&mdash;for probabilistic spatio-temporal forecasting on graph-structured data.</p>
+
+                <!-- AI chat introduction: progressively enhanced, see script.js -->
+                <div class="intro-chat animate-on-scroll" id="aiChatDemo">
+                    <div class="intro-chat-prompt" id="chatPromptBox">
+                        <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+                        <span id="chatInputFake"></span>
+                    </div>
+                    <div class="intro-chat-response" id="chatResponseBox">
+                        <span class="intro-chat-response-icon" aria-hidden="true">&#129302;</span>
+                        <p class="intro-chat-response-text" id="chatResponseText"></p>
+                    </div>
+                    <button type="button" class="chat-replay-btn" id="chatReplayBtn" aria-label="Replay introduction animation" title="Replay">
+                        <i class="fas fa-rotate-right" aria-hidden="true"></i>
+                    </button>
                 </div>
+
+                <!-- Static fallback: shown instead of the animation for no-JS visitors
+                     and anyone who prefers reduced motion. -->
+                <p class="intro-chat-fallback" id="chatFallbackText">
+                    <strong>Seyed</strong> is a PhD researcher at <strong>VUB (ETRO)</strong> working on
+                    deep generative models&mdash;<strong>diffusion models</strong>, <strong>flow matching</strong>,
+                    and <strong>LLMs</strong>&mdash;for probabilistic spatio-temporal forecasting. He has published
+                    at <strong>NeurIPS Workshops</strong> and <strong>IEEE MDM</strong>, and is currently seeking a
+                    research stay or visiting position.
+                </p>
+
                 <div class="hero-actions animate-on-scroll">
                     <a href="#publications" class="btn btn-primary">
                         <i class="fas fa-file-alt" aria-hidden="true"></i> Publications
@@ -280,59 +296,30 @@
                 </h2>
                 <div class="about-content animate-on-scroll">
                     <div class="about-text">
-                        <!-- AI chat introduction demo: progressively enhanced, see script.js -->
-                        <div class="ai-chat-demo" id="aiChatDemo" aria-hidden="true">
-                            <div class="chat-window">
-                                <div class="chat-window-header">
-                                    <div class="chat-window-dots" aria-hidden="true">
-                                        <span class="chat-dot chat-dot-red"></span>
-                                        <span class="chat-dot chat-dot-yellow"></span>
-                                        <span class="chat-dot chat-dot-green"></span>
-                                    </div>
-                                    <div class="chat-window-title">
-                                        <i class="fas fa-microchip" aria-hidden="true"></i>
-                                        <span>AI Assistant</span>
-                                    </div>
-                                    <button type="button" class="chat-replay-btn" id="chatReplayBtn" aria-label="Replay introduction animation" title="Replay">
-                                        <i class="fas fa-rotate-right" aria-hidden="true"></i>
-                                    </button>
-                                </div>
-                                <div class="chat-body" id="chatBody" role="log" aria-live="polite" aria-relevant="additions"></div>
-                                <div class="chat-input-bar" aria-hidden="true">
-                                    <div class="chat-input-fake" id="chatInputFake">&nbsp;</div>
-                                    <span class="chat-send-btn"><i class="fas fa-paper-plane" aria-hidden="true"></i></span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Static content: always in the DOM for search engines, screen readers
-                             without JS, and visitors who prefer reduced motion. -->
-                        <div class="about-text-content" id="aboutTextContent">
-                            <p>
-                                I am a <strong>3rd year PhD student</strong> (2023&ndash;2027) at the
-                                <strong>Department of Electronics and Informatics (ETRO)</strong>,
-                                <a href="https://www.vub.be/" target="_blank" rel="noopener noreferrer">Vrije Universiteit Brussel (VUB)</a>,
-                                under the supervision of
-                                <a href="https://researchportal.vub.be/en/persons/adrian-munteanu" target="_blank" rel="noopener noreferrer">Prof. Adrian Munteanu</a>.
-                            </p>
-                            <p>
-                                My research focuses on advancing <strong>spatio-temporal forecasting</strong> through
-                                deep generative models. I develop methods that leverage <strong>diffusion models</strong>,
-                                <strong>flow matching</strong>, and <strong>large language models</strong> to improve
-                                probabilistic predictions on graph-structured data&mdash;with applications in traffic
-                                forecasting and beyond.
-                            </p>
-                            <p>
-                                Prior to my PhD, I earned my <strong>Master&rsquo;s in Computer Science</strong> from
-                                <a href="https://aut.ac.ir/en" target="_blank" rel="noopener noreferrer">Amirkabir University of Technology</a>
-                                (Tehran Polytechnic) in 2022.
-                            </p>
-                            <p>
-                                My work has been published at top venues including <strong>NeurIPS Workshops</strong>
-                                and <strong>IEEE MDM</strong>, and I actively review for conferences such as
-                                <strong>KDD</strong>, <strong>NeurIPS</strong>, and <strong>ICASSP</strong>.
-                            </p>
-                        </div>
+                        <p>
+                            I am a <strong>3rd year PhD student</strong> (2023&ndash;2027) at the
+                            <strong>Department of Electronics and Informatics (ETRO)</strong>,
+                            <a href="https://www.vub.be/" target="_blank" rel="noopener noreferrer">Vrije Universiteit Brussel (VUB)</a>,
+                            under the supervision of
+                            <a href="https://researchportal.vub.be/en/persons/adrian-munteanu" target="_blank" rel="noopener noreferrer">Prof. Adrian Munteanu</a>.
+                        </p>
+                        <p>
+                            My research focuses on advancing <strong>spatio-temporal forecasting</strong> through
+                            deep generative models. I develop methods that leverage <strong>diffusion models</strong>,
+                            <strong>flow matching</strong>, and <strong>large language models</strong> to improve
+                            probabilistic predictions on graph-structured data&mdash;with applications in traffic
+                            forecasting and beyond.
+                        </p>
+                        <p>
+                            Prior to my PhD, I earned my <strong>Master&rsquo;s in Computer Science</strong> from
+                            <a href="https://aut.ac.ir/en" target="_blank" rel="noopener noreferrer">Amirkabir University of Technology</a>
+                            (Tehran Polytechnic) in 2022.
+                        </p>
+                        <p>
+                            My work has been published at top venues including <strong>NeurIPS Workshops</strong>
+                            and <strong>IEEE MDM</strong>, and I actively review for conferences such as
+                            <strong>KDD</strong>, <strong>NeurIPS</strong>, and <strong>ICASSP</strong>.
+                        </p>
                     </div>
                     <div class="about-highlights">
                         <div class="highlight-card">
